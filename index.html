@@ -9,8 +9,28 @@
     <h1>YOON</h1>
     <h5>Jeonghan</h5>
     <style>
-      background-image: url(ihttps://pbs.twimg.com/media/GZWLbgjasAIIABZ?format=jpg&name=4096x4096) size="100%" position="right" no-repeat;
-      background-color: #OOCED1 repeat
+      .split-container {
+      display: flex;
+      min-height: 100vh; /* Full viewport height */
+      width: 100%;
+    }
+
+    .left-side {
+      flex: 1; /* Takes up 50% of the width */
+      background-color: #OOCED1; /* Your solid color */
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .right-side {
+      flex: 1; /* Takes up the other 50% */
+      background-image: url('https://pbs.twimg.com/media/GZWLbgjasAIIABZ?format=jpg&name=4096x4096');
+      background-size: cover; /* Ensures image fills the space without stretching */
+      background-position: center; /* Keeps the focal point centered */
+    }
     </style>
   </body>
 </html>
