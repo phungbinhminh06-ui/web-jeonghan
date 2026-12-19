@@ -1,7 +1,5 @@
-block {
+body {
   background-color: #00CED1; /* màu ngọc lam đậm */
-  height: 100%;
-  position: fixed;
 }
 ul {
   list-style-type: none; /* Bỏ dấu chấm tròn mặc định */
