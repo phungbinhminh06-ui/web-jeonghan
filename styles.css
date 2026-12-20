@@ -1,3 +1,7 @@
+body {
+  background-color: darkturquoise;
+}
+
 p {
   font-family: Comic Sans MS, cursive;
   text-align: left;
@@ -23,8 +27,4 @@ p {
   font-size: 35px;
   color: white;
   padding-top: 30px;
-}
-
-body {
-  background-color: darkturquoise;
 }
